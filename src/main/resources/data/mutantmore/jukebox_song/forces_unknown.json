@@ -1,0 +1,8 @@
+{
+  "description": {
+    "translate": "item.mutantmore.music_disc_forces_unknown.desc"
+  },
+  "comparator_output": 14,
+  "length_in_seconds": 73.845,
+  "sound_event": "mutantmore:music.forces_unknown_disc"
+}

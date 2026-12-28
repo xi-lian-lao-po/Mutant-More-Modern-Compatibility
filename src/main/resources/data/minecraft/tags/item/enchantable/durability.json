@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "mutantmore:adaptive_crossbow",
+    "mutantmore:desert_horn",
+    "mutantmore:hogfist_gauntlet",
+    "mutantmore:hoglance",
+    "mutantmore:husk_hammer",
+    "mutantmore:leafblower",
+    "mutantmore:mutant_blaze_shields",
+    "mutantmore:mutant_jungle_zombie_arm",
+    "mutantmore:sand_cannon",
+    "mutantmore:withered_scimitar",
+    "mutantmore:mutant_shulker_shield",
+    "mutantmore:hog_helm",
+    "mutantmore:mutant_wither_skeleton_chestplate",
+    "mutantmore:mutant_wither_skeleton_leggings",
+    "mutantmore:mutant_wither_skeleton_boots"
+  ]
+}
