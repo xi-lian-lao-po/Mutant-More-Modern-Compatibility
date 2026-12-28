@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_dye",
+  "category": "misc",
+  "target": "mutantmore:mutant_shulker_shield",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "mutantmore:mutant_shulker_shield"
+  }
+}

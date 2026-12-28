@@ -1,0 +1,8 @@
+{
+  "description": {
+    "translate": "item.mutantmore.music_disc_adrenaline_rush.desc"
+  },
+  "comparator_output": 12,
+  "length_in_seconds": 87.272,
+  "sound_event": "mutantmore:music.adrenaline_rush_disc"
+}

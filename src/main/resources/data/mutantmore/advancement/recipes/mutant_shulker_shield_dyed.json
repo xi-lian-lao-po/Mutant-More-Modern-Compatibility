@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_shield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "mutantmore:mutant_shulker_shield"}]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {"recipe": "mutantmore:mutant_shulker_shield_dyed"}
+    }
+  },
+  "requirements": [["has_shield", "has_the_recipe"]],
+  "rewards": {"recipes": ["mutantmore:mutant_shulker_shield_dyed"]}
+}
